@@ -638,7 +638,7 @@
                 "sections": [
                     {
                         "name": "Chop down your first tree.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -657,7 +657,7 @@
                 "sections": [
                     {
                         "name": "Craft your first work bench.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -676,7 +676,7 @@
                 "sections": [
                     {
                         "name": "Obtain your first hammer via crafting or otherwise.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -695,7 +695,7 @@
                 "sections": [
                     {
                         "name": "Equip armor in all three armor slots: head, chest, and feet.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -714,7 +714,7 @@
                 "sections": [
                     {
                         "name": "Equip armor or vanity clothing in all three social slots.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -733,7 +733,7 @@
                 "sections": [
                     {
                         "name": "Mine your first nugget of ore with a pickaxe.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -752,7 +752,7 @@
                 "sections": [
                     {
                         "name": "Build a house suitable enough for your first town NPC, such as the guide, to move into.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -771,7 +771,7 @@
                 "sections": [
                     {
                         "name": "Obtain an anvil made from iron or lead.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -790,7 +790,7 @@
                 "sections": [
                     {
                         "name": "Spend over 1 gold being treated by the nurse.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -809,7 +809,7 @@
                 "sections": [
                     {
                         "name": "Equip a dye in every possible dye slot.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -828,7 +828,7 @@
                 "sections": [
                     {
                         "name": "Survive a long fall with just a sliver of health remaining.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -847,7 +847,7 @@
                 "sections": [
                     {
                         "name": "Craft a mana crystal out of fallen stars, and consume it.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -866,7 +866,7 @@
                 "sections": [
                     {
                         "name": "Survive your character's first full night.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -885,7 +885,7 @@
                 "sections": [
                     {
                         "name": "Trick a gnome into turning into stone!",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -923,7 +923,7 @@
                 "sections": [
                     {
                         "name": "Deliver headpats to the town pet.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1113,7 +1113,7 @@
                 "sections": [
                     {
                         "name": "You can only go down from here!",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1132,7 +1132,7 @@
                 "sections": [
                     {
                         "name": "Become a victim to a nasty underground trap.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1151,7 +1151,7 @@
                 "sections": [
                     {
                         "name": "Throw a yoyo.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1170,7 +1170,7 @@
                 "sections": [
                     {
                         "name": "Defeat an enemy by running it over with a minecart.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1189,7 +1189,7 @@
                 "sections": [
                     {
                         "name": "Encounter a fairy.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1208,7 +1208,7 @@
                 "sections": [
                     {
                         "name": "Discover a golden chest underground and take a peek at its contents.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1227,7 +1227,7 @@
                 "sections": [
                     {
                         "name": "Discover and smash your first heart crystal underground.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1246,7 +1246,7 @@
                 "sections": [
                     {
                         "name": "Equip your first grappling hook.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1265,7 +1265,7 @@
                 "sections": [
                     {
                         "name": "Obtain a boss-summoning item.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1284,7 +1284,7 @@
                 "sections": [
                     {
                         "name": "Stumble into a spider cavern in the underground.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1303,7 +1303,7 @@
                 "sections": [
                     {
                         "name": "Build or encounter a glowing mushroom field above the surface.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1341,7 +1341,7 @@
                 "sections": [
                     {
                         "name": "You were so preoccupied with whether or not you could open the chest that you didn't stop to think if you should.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1398,7 +1398,7 @@
                 "sections": [
                     {
                         "name": "Spelunk deep enough to reach the molten underworld.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1417,7 +1417,7 @@
                 "sections": [
                     {
                         "name": "The only way is up!",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1436,7 +1436,7 @@
                 "sections": [
                     {
                         "name": "Using explosives or your trusty hammer, smash a Shadow Orb or Crimson Heart in the evil parts of your world.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1455,7 +1455,7 @@
                 "sections": [
                     {
                         "name": "Meet with a tenant who's as happy as they possibly can be!",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1474,7 +1474,7 @@
                 "sections": [
                     {
                         "name": "Obtain a minishark.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1512,7 +1512,7 @@
                 "sections": [
                     {
                         "name": "Equip a mount.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1569,7 +1569,7 @@
                 "sections": [
                     {
                         "name": "Enter a misty graveyard filled with the surly dead.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
                         "access_rules": []
                     }
                 ]
@@ -1607,7 +1607,7 @@
                 "sections": [
                     {
                         "name": "Craft a molten pickaxe using the hottest of materials.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1626,7 +1626,7 @@
                 "sections": [
                     {
                         "name": "Drop a lure in a pool of lava for a pre-fried haul!",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1664,7 +1664,7 @@
                 "sections": [
                     {
                         "name": "Discover a large bee's hive deep in the jungle.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1683,7 +1683,7 @@
                 "sections": [
                     {
                         "name": "Fire a Bee Gun while wearing a full set of Bee Armor.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": []
                     }
                 ]
@@ -1702,7 +1702,7 @@
                 "sections": [
                     {
                         "name": "Steal a key from the dungeon's undead denizens, and unlock one of their precious golden chests.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": ["post_skeletron"]
                     }
                 ]
@@ -1721,7 +1721,7 @@
                 "sections": [
                     {
                         "name": "Smash a demon or crimson altar with a powerful, holy hammer.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": ["hardmode"]
                     }
                 ]
@@ -1740,7 +1740,7 @@
                 "sections": [
                     {
                         "name": "Mine a powerful ore that has been newly blessed upon your world.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": ["hardmode"]
                     }
                 ]
@@ -1778,7 +1778,7 @@
                 "sections": [
                     {
                         "name": "Equip a pair of wings.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": ["[hardmode]"]
                     }
                 ]
@@ -1797,7 +1797,7 @@
                 "sections": [
                     {
                         "name": "Defeat the Dreadnautilus, murderous mollusk lurking beneath the surface of the sanguine seas.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": ["hardmode"]
                     }
                 ]
@@ -1816,7 +1816,7 @@
                 "sections": [
                     {
                         "name": "Build a house in a mushroom biome and have the Truffle move in.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
                         "access_rules": ["hardmode"]
                     }
                 ]
@@ -1835,7 +1835,7 @@
                 "sections": [
                     {
                         "name": "Obtain a rainbow rod.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": ["hardmode"]
                     }
                 ]
@@ -1854,7 +1854,7 @@
                 "sections": [
                     {
                         "name": "Consume a life fruit, which grows in the thick of subterranean jungle grass.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_the_twins",
                             "hardmode,post_the_destroyer",
@@ -1877,7 +1877,7 @@
                 "sections": [
                     {
                         "name": "Attain maximum life and mana possible without accessories or buffs.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_the_twins",
                             "hardmode,post_the_destroyer",
@@ -1900,7 +1900,7 @@
                 "sections": [
                     {
                         "name": "Defeat the three nocturnal mechanical menaces: the Twins, the Destroyer, and Skeletron Prime.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_skeletron",
                             "hardmode,$has_not|post_skeletron_prime,[post_skeletron]"
@@ -1922,7 +1922,7 @@
                 "sections": [
                     {
                         "name": "Do battle against the Twins, the Destroyer, and Skeletron Prime simultaneously and emerge victorious.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_skeletron",
                             "hardmode,$has_not|post_skeletron_prime,[post_skeletron]"
@@ -1944,7 +1944,7 @@
                 "sections": [
                     {
                         "name": "Craft a drax or pickaxe axe using hallowed bars, and the souls of the three mechanical bosses.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_skeletron",
                             "hardmode,$has_not|post_skeletron_prime,[post_skeletron]"
@@ -1966,7 +1966,7 @@
                 "sections": [
                     {
                         "name": "Mine chlorophyte, an organic ore found deep among the thickest of flora.",
-                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastPlantera,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_skeletron",
                             "hardmode,$has_not|post_skeletron_prime,[post_skeletron]",
@@ -1990,7 +1990,7 @@
                 "sections": [
                     {
                         "name": "Command nine summoned minions simultaneously.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_queen_bee,post_plantera",
                             "hardmode,post_skeletron,post_plantera",
@@ -2013,7 +2013,7 @@
                 "sections": [
                     {
                         "name": "Have all possible town NPCs living in your world.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_plantera,post_the_twins,post_skeletron,post_queen_bee,post_goblin_army,post_evil_boss",
                             "hardmode,post_plantera,post_the_destroyer,post_skeletron,post_queen_bee,post_goblin_army,post_evil_boss",
@@ -2036,7 +2036,7 @@
                 "sections": [
                     {
                         "name": "Obtain a rare treasure from a difficult monster in the dungeon.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": ["post_skeletron,post_plantera"]
                     }
                 ]
@@ -2055,7 +2055,7 @@
                 "sections": [
                     {
                         "name": "Unlock one of the dungeon's large, mysterious chests with a special key.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": ["post_skeletron,hardmode,post_plantera"]
                     }
                 ]
@@ -2074,7 +2074,7 @@
                 "sections": [
                     {
                         "name": "Fire a rainbow gun while riding on a unicorn.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": ["post_skeletron,hardmode,post_plantera"]
                     }
                 ]
@@ -2093,7 +2093,7 @@
                 "sections": [
                     {
                         "name": "Breach the impenetrable walls of the jungle temple.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": ["hardmode,post_the_twins,post_the_destroyer,post_skeletron_prime"]
                     }
                 ]
@@ -2112,7 +2112,7 @@
                 "sections": [
                     {
                         "name": "Obtain a Terra Blade, forged from the finest blades of light and darkness.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": ["hardmode,post_plantera,post_skeletron,post_the_twins,post_the_destroyer,post_skeletron_prime"]
                     }
                 ]
@@ -2131,7 +2131,7 @@
                 "sections": [
                     {
                         "name": "Survive a solar eclipse, a day darker than night filled with creatures of horror.",
-                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
                         "access_rules": [
                             "hardmode,post_the_twins,[post_the_destroyer],[post_skeletron_prime]",
                             "hardmode,[post_the_twins],post_the_destroyer,[post_skeletron_prime]",
@@ -2156,7 +2156,7 @@
                 "sections": [
                     {
                         "name": "Reach the 15th wave of a pumpkin moon, where evil lurks among the autumn harvest.",
-                        "visibility_rules": ["$hasGoalOfAtLeastEmpressOfLight,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastEmpressOfLight,$hasAchievementsNormal"],
                         "access_rules": ["hardmode,post_skeletron,post_plantera"]
                     }
                 ]
@@ -2175,7 +2175,7 @@
                 "sections": [
                     {
                         "name": "Reach the 15th wave of a frost moon, where the festive season quickly degrades into madness.",
-                        "visibility_rules": ["$hasGoalOfAtLeastEmpressOfLight,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastEmpressOfLight,$hasAchievementsNormal"],
                         "access_rules": ["hardmode,post_skeletron,post_plantera"]
                     }
                 ]
@@ -2194,7 +2194,7 @@
                 "sections": [
                     {
                         "name": "Defeat every boss in Terraria.",
-                        "visibility_rules": ["$hasGoalOfAtLeastZenith,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastZenith,$hasAchievementsNormal"],
                         "access_rules": ["hardmode,post_skeletron,post_the_twins,post_the_destroyer,post_skeletron_prime,post_golem,post_plantera"]
                     }
                 ]
@@ -2213,8 +2213,160 @@
                 "sections": [
                     {
                         "name": "Obtain the Terrarian.",
-                        "visibility_rules": ["$hasGoalOfAtLeastZenith,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastZenith,$hasAchievementsNormal"],
                         "access_rules": ["hardmode,post_skeletron,post_golem"]
+                    }
+                ]
+            },
+            {
+                "name": "Unusual Survival Strategies",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1762,
+                        "y": 1752,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Delay death from drowning by drinking water. It doesn't make much sense, but you did what you had to do.",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsEarly"],
+                        "access_rules": []
+                    }
+                ]
+            },
+            {
+                "name": "Feast of Midas",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1892,
+                        "y": 1752,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain Golden Delight, the highest quality meal made from the highest quality... ingredients.",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
+                        "access_rules": []
+                    }
+                ]
+            },
+            {
+                "name": "A Shimmer In The Dark",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1112,
+                        "y": 1882,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Shimmer an item into another item. What other transmutations can you find?",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
+                        "access_rules": []
+                    }
+                ]
+            },
+            {
+                "name": "And Good Riddance!",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1242,
+                        "y": 1882,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Completely purify all Corruption, Crimson, and Hallow from your world, until the Dryad is satisfied!",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsGrindy"],
+                        "access_rules": ["post_eye_of_cthulhu", "post_evil_boss", "post_skeletron"]
+                    }
+                ]
+            },
+            {
+                "name": "Black Mirror",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1372,
+                        "y": 1882,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Cell Phone. You'll never leave home without it again.",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsGrindy"],
+                        "access_rules": ["post_goblin_army,post_skeletron"]
+                    }
+                ]
+            },
+            {
+                "name": "Ankhumulation Complete",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1502,
+                        "y": 1882,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Ankh Shield, the finest protection from unpleasant maladies and ailments.",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsGrindy"],
+                        "access_rules": ["hardmode,post_goblin_army,post_skeletron"]
+                    }
+                ]
+            },
+            {
+                "name": "The Great Slime Mitosis",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1632,
+                        "y": 1882,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Find all of the Slime Pets and have them move in!",
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievementsNormal"],
+                        "access_rules": ["hardmode,post_skeletron"]
+                    }
+                ]
+            },
+            {
+                "name": "To Infinity... and Beyond!",
+                "map_locations": [
+                    {
+                        "map": "terraria",
+                        "x": 1762,
+                        "y": 1882,
+                        "size": 32,
+                        "border_thickness": 2
+                    }
+                ],
+                "sections": [
+                    {
+                        "name": "Fly a Kwad Racer into outer space.",
+                        "visibility_rules": ["$hasGoalOfAtLeastGolem,$hasAchievementsNormal"],
+                        "access_rules": ["hardmode,post_plantera"]
                     }
                 ]
             }

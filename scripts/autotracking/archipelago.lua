@@ -4,6 +4,27 @@ ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
 
 CURRENT_INDEX = -1
 
+-- Goal location name (as sent in slot data) -> goal setting code
+GOAL_MAPPING = {
+    ["The Twins"] = "goal_mechanical_bosses",
+    ["The Destroyer"] = "goal_mechanical_bosses",
+    ["Skeletron Prime"] = "goal_mechanical_bosses",
+    ["Plantera"] = "goal_plantera",
+    ["Golem"] = "goal_golem",
+    ["Empress of Light"] = "goal_empress_of_light",
+    ["Lunatic Cultist"] = "goal_lunatic_cultist",
+    ["Moon Lord"] = "goal_moon_lord",
+    ["Infinity +1 Sword"] = "goal_zenith"
+}
+
+-- Slot data option name -> achievement setting code
+ACHIEVEMENT_MAPPING = {
+    ["early_achievements"] = "achievements_early",
+    ["normal_achievements"] = "achievements_normal",
+    ["grindy_achievements"] = "achievements_grindy",
+    ["fishing_achievements"] = "achievements_fishing"
+}
+
 
 function onClear(slotData)
     CURRENT_INDEX = -1
@@ -46,63 +67,25 @@ function onClear(slotData)
     end
 
     -- Reset Settings
-    Tracker:FindObjectForCode("goal_mechanical_bosses").Active = false
-    Tracker:FindObjectForCode("goal_plantera").Active = false
-    Tracker:FindObjectForCode("goal_golem").Active = false
-    Tracker:FindObjectForCode("goal_empress_of_light").Active = false
-    Tracker:FindObjectForCode("goal_lunatic_cultist").Active = false
-    Tracker:FindObjectForCode("goal_moon_lord").Active = false
-    Tracker:FindObjectForCode("goal_zenith").Active = false
+    for _, goalTrackerKey in pairs(GOAL_MAPPING) do
+        Tracker:FindObjectForCode(goalTrackerKey).Active = false
+    end
 
     if slotData['goal'] then
-        local goalValue = slotData['goal'][1]
-        local goalTrackerKey = nil
+        for _, goalValue in pairs(slotData['goal']) do
+            local goalTrackerKey = GOAL_MAPPING[goalValue]
 
-        if goalValue == "The Twins" or goalValue == "The Destroyer" or goalValue == "Skeletron Prime" then
-            goalTrackerKey = "goal_mechanical_bosses"
-        elseif goalValue == "Plantera" then
-            goalTrackerKey = "goal_plantera"
-        elseif goalValue == "Golem" then
-            goalTrackerKey = "goal_golem"
-        elseif goalValue == "Empress of Light" then
-            goalTrackerKey = "goal_empress_of_light"
-        elseif goalValue == "Lunatic Cultist" then
-            goalTrackerKey = "goal_lunatic_cultist"
-        elseif goalValue == "Moon Lord" then
-            goalTrackerKey = "goal_moon_lord"
-        elseif goalValue == "Zenith" then
-            goalTrackerKey = "goal_zenith"
-        end
-
-        if goalTrackerKey then
-            local goalTrackerObject = Tracker:FindObjectForCode(goalTrackerKey)
-            goalTrackerObject.Active = true
+            if goalTrackerKey then
+                Tracker:FindObjectForCode(goalTrackerKey).Active = true
+            elseif AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
+                print(string.format("onClear: Unsupported goal %s", goalValue))
+            end
         end
     end
 
-    Tracker:FindObjectForCode("achievements_none").Active = false
-    Tracker:FindObjectForCode("achievements_exclude_fishing").Active = false
-    Tracker:FindObjectForCode("achievements_exclude_grindy").Active = false
-    Tracker:FindObjectForCode("achievements_all").Active = false
-
-    if slotData['achievements'] then
-        local achievementValue = slotData['achievements']
-        local achievementTrackerKey = nil
-
-        if achievementValue == 0 then
-            achievementTrackerKey = "achievements_none"
-        elseif achievementValue == 1 then
-            achievementTrackerKey = "achievements_exclude_grindy"
-        elseif achievementValue == 2 then
-            achievementTrackerKey = "achievements_exclude_fishing"
-        elseif achievementValue == 3 then
-            achievementTrackerKey = "achievements_all"
-        end
-
-        if achievementTrackerKey then
-            local achievementTrackerObject = Tracker:FindObjectForCode(achievementTrackerKey)
-            achievementTrackerObject.Active = true
-        end
+    for slotDataKey, achievementTrackerKey in pairs(ACHIEVEMENT_MAPPING) do
+        local achievementValue = slotData[slotDataKey]
+        Tracker:FindObjectForCode(achievementTrackerKey).Active = achievementValue == 1 or achievementValue == true
     end
 
     Tracker:FindObjectForCode("deathlink").Active = false

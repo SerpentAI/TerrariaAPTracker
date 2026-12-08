@@ -17,14 +17,12 @@
                         "h_alignment": "left",
                         "rows": [
                             [
-                                "achievements_none"
+                                "achievements_early",
+                                "achievements_normal"
                             ],
                             [
-                                "achievements_exclude_fishing",
-                                "achievements_exclude_grindy"
-                            ],
-                            [
-                                "achievements_all"
+                                "achievements_grindy",
+                                "achievements_fishing"
                             ]
                         ]
                     }
