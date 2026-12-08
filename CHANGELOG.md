@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+* Update for the new Terraria Archipelago world (1.4.4)
+* Replace the achievements setting with the new Early / Normal / Grindy / Fishing options
+* Add the new achievements
+
 ## 0.1.5
 
 * Fix Slayer of Worlds achievement logical requirements

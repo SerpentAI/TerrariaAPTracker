@@ -132,28 +132,28 @@
         "codes": "goal_zenith"
     },
     {
-        "name": "Achievements: None",
+        "name": "Achievements: Early",
         "type": "toggle",
-        "img": "/images/settings/achievements_none.png",
-        "codes": "achievements_none"
+        "img": "/images/settings/achievements_early.png",
+        "codes": "achievements_early"
     },
     {
-        "name": "Achievements: Exclude Fishing",
+        "name": "Achievements: Normal",
         "type": "toggle",
-        "img": "/images/settings/achievements_exclude_fishing.png",
-        "codes": "achievements_exclude_fishing"
+        "img": "/images/settings/achievements_normal.png",
+        "codes": "achievements_normal"
     },
     {
-        "name": "Achievements: Exclude Grindy",
+        "name": "Achievements: Grindy",
         "type": "toggle",
-        "img": "/images/settings/achievements_exclude_grindy.png",
-        "codes": "achievements_exclude_grindy"
+        "img": "/images/settings/achievements_grindy.png",
+        "codes": "achievements_grindy"
     },
     {
-        "name": "Achievements: All",
+        "name": "Achievements: Fishing",
         "type": "toggle",
-        "img": "/images/settings/achievements_all.png",
-        "codes": "achievements_all"
+        "img": "/images/settings/achievements_fishing.png",
+        "codes": "achievements_fishing"
     },
     {
         "name": "Deathlink",
